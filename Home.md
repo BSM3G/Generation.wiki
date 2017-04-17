@@ -1,15 +1,15 @@
 Most all of the generation script is streamlined so you only have to setup for each new directory you want using the `NormalSetup.csh` script, and run over the grid using the `master.sh` script.  To learn more about the different files, read the descriptions.
 
 # Table of Contents
-+ [`check_run_status.sh`](#check_run_statussh-1)
-+ [`deleteLocalLogFileDirectories.csh`](#deletelocallogfiledirectoriescsh-1)
-+ [`get_files.sh`](#get_filessh-1)
-+ [`master.sh`](#mastersh-1)
-+ [`NormalSetup.csh`](#normalsetupcsh-1)
-+ [`addingRoot_recursive.sh`](#addingroot_recursivesh-1)
-+ [`addingRoot.sh`](#addingrootsh-1)
-+ [`deleteEOSAnalysisRootFiles.csh`](#deleteeosanalysisrootfilescsh-1)
-+ [`tntAnalyze.sh`](#tntAnalyzesh-1)
++ [`check_run_status.sh`](#check_run_statussh)
++ [`deleteLocalLogFileDirectories.csh`](#deletelocallogfiledirectoriescsh)
++ [`get_files.sh`](#get_filessh)
++ [`master.sh`](#mastersh)
++ [`NormalSetup.csh`](#normalsetupcsh)
++ [`addingRoot_recursive.sh`](#addingroot_recursivesh)
++ [`addingRoot.sh`](#addingrootsh)
++ [`deleteEOSAnalysisRootFiles.csh`](#deleteeosanalysisrootfilescsh)
++ [`tntAnalyze.sh`](#tntAnalyzesh)
 
 # Before `NormalSetup.csh`
 
