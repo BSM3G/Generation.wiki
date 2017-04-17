@@ -1,5 +1,14 @@
 Most all of the generation script is streamlined so you only have to setup for each new directory you want using the `NormalSetup.csh` script, and run over the grid using the `master.sh` script.  To learn more about the different files, read the descriptions.
 
+# Table of Contents
+### [`check_run_status.sh`](#`check_run_status.sh`)
+###
+###
+###
+###
+###
+
+
 # Before `NormalSetup.csh`
 
 ## `check_run_status.sh`
@@ -53,7 +62,9 @@ If any of these things change for trying to send files to the grid, make sure yo
 
 ## `addingRoot_recursive.sh`
 
-This is the program that adds the EOS files together and creates the collective Sample output.  This works using condor to speed up
+This is the program that adds the EOS files together and creates the collective Sample output.  This works using condor to speed up the adding of root files together.  It works by adding the files in a tree-like way, adding a chuck together then adding the chucks together to make new chucks, and so on.  
+
+The number of files that are added in each chuck is determined by the variable `magicNumber`.  This number can be optimized for fasted adding time, but the process only takes a minute, so messing around with this may have very little gain overall.
 
 ### `addingRoot.sh`
 
@@ -67,6 +78,6 @@ This file deletes all of the root files stored in the EOS area.  The programs ru
 
 Since the whole Analysis process only takes a few minutes, it is less advisable to save old, un-hadd-ed files together, but if one wants to, these files can be put into a seperate directory area, or `NormalSetup.csh` can be run again to give a fresh area for the Analysis to happen.
 
-## `tntAnlyze.sh`
+## `tntAnalyze.sh`
 
-This is the file used by condor to run the `Analyzer`.  It simply copies the Analyzer files to the condor area, runs the `Analyzer`, and copies the output to the specified EOS area.
+This is the file used by condor to run the `Analyzer`.  It simply copies the Analyzer files to the condor area, runs the `Analyzer`, and copies the output to the specified EOS area.  All of the output and errors from this file are sent back as `*.stdout` and `*.stderr` files.  
